@@ -1,0 +1,12 @@
+backups/
+*.zip
+.env*
+!.env.example
+private/
+originals/
+*.raw
+*.cr3
+*.nef
+*.arw
+node_modules/
+dist/

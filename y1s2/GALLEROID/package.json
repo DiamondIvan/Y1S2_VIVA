@@ -1,0 +1,19 @@
+{
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.27.7",
+    "jsdom": "^26.1.0",
+    "prettier": "^3.10.3"
+  },
+  "name": "galleroid",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "test": "npm run build && node --test",
+    "dev": "node --watch-path=src --watch-path=public --watch-path=scripts scripts/dev.js"
+  },
+  "private": true
+}

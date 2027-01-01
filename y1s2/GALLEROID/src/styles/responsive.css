@@ -1,0 +1,89 @@
+/* Tablet and phone overrides. Load this after style.css. */
+@media (max-width: 900px) {
+  .desktop-nav {
+    display: none;
+  }
+  .menu-button {
+    display: block;
+  }
+  .opening .button {
+    padding: 0.9rem 1rem;
+    font-size: 14px;
+  }
+}
+@media (max-width: 760px) {
+  .site-header {
+    height: 66px;
+  }
+  .header-actions {
+    gap: 6px;
+  }
+  .header-actions .button {
+    padding: 0.55rem 0.8rem;
+  }
+  .landscape {
+    display: block;
+    min-height: 95svh;
+  }
+  .landscape > img {
+    height: 62%;
+    top: auto;
+    object-position: 88% bottom;
+  }
+  .landscape:after {
+    background: linear-gradient(
+      var(--bg) 38%,
+      transparent 66%,
+      transparent 94%,
+      var(--bg)
+    );
+  }
+  .opening {
+    padding: 100px 0 max(45svh, 340px);
+  }
+  .opening h1 {
+    max-width: 100%;
+    font-size: min(8.6vw, 60px);
+  }
+  .opening p {
+    max-width: 100%;
+    margin: 1.3rem 0;
+  }
+  .categories {
+    gap: 12px;
+    font-size: 12px;
+    margin-top: 1rem;
+  }
+  .opening .actions {
+    gap: 8px;
+  }
+  .opening .button {
+    font-size: 13px;
+    padding: 0.8rem 0.9rem;
+    gap: 6px;
+  }
+  .spread {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  .spread:nth-of-type(even) .cover {
+    order: 0;
+  }
+  .photo-grid.masonry {
+    columns: 1;
+  }
+  .photo-grid.editorial {
+    grid-template-columns: 1fr;
+  }
+  .page-head {
+    padding-top: 7rem;
+  }
+  .page-head > h1 {
+    font-size: clamp(38px, 11vw, 64px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .petals {
+    display: none;
+  }
+}
